@@ -502,6 +502,22 @@
         },
     
         {
+        "name": "AI_Music_Studio",
+    
+        "description": "AI Music Studio - free, open-source music studio with local AI song and loop generation",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"pierrecinema","url":"https://github.com/pierrecinema"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"pierrecinema/ai-music-studio"},{"type":"Download","url":"https://github.com/pierrecinema/ai-music-studio/releases"}],
+        "icons": ["AI_Music_Studio/icons/512x512/ai-music-studio.png"],
+        "screenshots" : ["AI_Music_Studio/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "AI_Shell_Desktop",
     
         "description": "AI Shell Desktop: an Electron shell composed as a DeepSeek Harness Cordis plugin",
@@ -1467,6 +1483,22 @@
         },
     
         {
+        "name": "AirShow",
+    
+        "description": "Receive screen mirroring via AirPlay, Google Cast, Miracast and DLNA",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"zitlem","url":"https://github.com/zitlem"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"zitlem/AirShow"},{"type":"Download","url":"https://github.com/zitlem/AirShow/releases"}],
+        "icons": ["AirShow/icons/512x512/airshow.png"],
+        "screenshots" : ["AirShow/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "Airspaces",
     
         "description": "An online map for your X-Plane flight sessions",
@@ -1570,6 +1602,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.16"
+        },
+    
+        {
+        "name": "AliceHub",
+    
+        "description": "Native AliceSoft System 1-4 game launcher",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"TomorrowX6","url":"https://github.com/TomorrowX6"}],
+        "license" : "GPL-2.0",
+        "links": [{"type":"GitHub","url":"TomorrowX6/AliceHub"},{"type":"Download","url":"https://github.com/TomorrowX6/AliceHub/releases"}],
+        "icons": ["AliceHub/icons/256x256/alicehub.png"],
+        "screenshots" : ["AliceHub/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -3187,6 +3235,22 @@
         },
     
         {
+        "name": "Asura",
+    
+        "description": "Asura 0.1.114",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"terion-labs","url":"https://github.com/terion-labs"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"terion-labs/asura"},{"type":"Download","url":"https://github.com/terion-labs/asura/releases"}],
+        "icons": ["Asura/icons/512x512/sh.asura.png"],
+        "screenshots" : ["Asura/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.38"
+        },
+    
+        {
         "name": "AtCore",
     
         "categories": ["Graphics"],
@@ -3442,6 +3506,22 @@
         },
     
         {
+        "name": "Aula-F75-software",
+    
+        "description": "Unofficial companion app for AULA F75, F75 Pro and F87 keyboards: battery, lighting effects and per-key RGB.",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"FaizAsta","url":"https://github.com/FaizAsta"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"FaizAsta/Aula-F75-software"},{"type":"Download","url":"https://github.com/FaizAsta/Aula-F75-software/releases"}],
+        "icons": ["Aula-F75-software/icons/512x512/aula-control.png"],
+        "screenshots" : ["Aula-F75-software/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
+        },
+    
+        {
         "name": "Aula",
     
         "description": "Turns your notes, slides and past exams, or any topic, into an interactive course and studies it with you.",
@@ -3554,6 +3634,17 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.25"
+        },
+    
+        {
+        "name": "AutoPosterAI",
+    
+        "categories": [null],
+        "authors" : [{"name":"autoposterai","url":"https://github.com/autoposterai"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"autoposterai/desktop"},{"type":"Download","url":"https://github.com/autoposterai/desktop/releases"}],
+        "icons": ["AutoPosterAI/icons/128x128/AutoPosterAI.png"],
+        "screenshots" : ["AutoPosterAI/screenshot.png"]
         },
     
         {
@@ -3952,7 +4043,7 @@
         "license" : "MIT",
         "links": [{"type":"GitHub","url":"mottobug/BamCam"},{"type":"Download","url":"https://github.com/mottobug/BamCam/releases"}],
         "icons": ["BamCam/icons/256x256/bamcam.png"],
-        "screenshots" : ["BamCam/screenshot.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/mottobug/BamCam/main/docs/screenshots/sketch-toolpaths.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.27"
@@ -4068,6 +4159,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.30"
+        },
+    
+        {
+        "name": "BaseCraft",
+    
+        "description": "Tables, queries, forms, reports and macros, in a single .basecraft file that is an ordinary SQLite database.",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"gdsolutions-dev","url":"https://github.com/gdsolutions-dev"}],
+        "license" : "AGPL-3.0",
+        "links": [{"type":"GitHub","url":"gdsolutions-dev/BaseCraft"},{"type":"Download","url":"https://github.com/gdsolutions-dev/BaseCraft/releases"}],
+        "icons": ["BaseCraft/icons/1024x1024/basecraft.png"],
+        "screenshots" : ["BaseCraft/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
         },
     
         {
@@ -6787,6 +6894,22 @@
         },
     
         {
+        "name": "Cardloader",
+    
+        "description": "Scan and analyse collectible cards with Ximilar",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"Ximilar-com","url":"https://github.com/Ximilar-com"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"Ximilar-com/cardloader"},{"type":"Download","url":"https://github.com/Ximilar-com/cardloader/releases"}],
+        "icons": ["Cardloader/icons/128x128/cardloader.png"],
+        "screenshots" : ["Cardloader/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "CaretFlow",
     
         "description": "CaretFlow - a fast, seamless Markdown reader & editor",
@@ -7432,6 +7555,22 @@
         },
     
         {
+        "name": "Chocolate_Stunts",
+    
+        "description": "<p>Chocolate Stunts is a modern port of Stunts 1.1, the 1991 racing game.\n      Drive custom cars, build stunt tracks and race against replays.\n      Optional enhancements include widescreen graphics, a higher frame rate\n      and an extended track editor.</p>\n<p>To play, choose a folder containing your own original Broderbund\n      Stunts 1.1 game files in the launcher.</p>",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"CommonLoon102","url":"https://github.com/CommonLoon102"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"CommonLoon102/restunts-bb11"},{"type":"Download","url":"https://github.com/CommonLoon102/restunts-bb11/releases"}],
+        "icons": ["Chocolate_Stunts/icons/scalable/restunts.svg"],
+        "screenshots" : ["https://raw.githubusercontent.com/CommonLoon102/restunts-bb11/main/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.9"
+        },
+    
+        {
         "name": "ChonkCraft",
     
         "description": "Launch ChonkCraft and manage its graphics packs",
@@ -7712,6 +7851,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.25"
+        },
+    
+        {
+        "name": "ClamUI",
+    
+        "description": "A graphical interface for ClamAV antivirus",
+    
+        "categories": ["GTK"],
+        "authors" : [{"name":"linx-systems","url":"https://github.com/linx-systems"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"linx-systems/clamui"},{"type":"Download","url":"https://github.com/linx-systems/clamui/releases"}],
+        "icons": ["ClamUI/icons/scalable/io.github.linx_systems.ClamUI.svg"],
+        "screenshots" : ["https://raw.githubusercontent.com/linx-systems/clamui/986c25d6497d5cd20cb48ff68a7a3ecbe1339a1e/screenshots/main_view.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -8716,6 +8871,22 @@
         "links": [{"type":"GitHub","url":"ManuelCoimbra/coiman-ide"},{"type":"Download","url":"https://github.com/ManuelCoimbra/coiman-ide/releases"}],
         "icons": ["Coiman_IDE/icons/scalable/io.github.manuelcoimbra.CoimanIde.svg"],
         "screenshots" : ["Coiman_IDE/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Coldplate",
+    
+        "description": "Fan and pump control for water-cooled computers",
+    
+        "categories": ["System"],
+        "authors" : [{"name":"sknowledge1","url":"https://github.com/sknowledge1"}],
+        "license" : "GPL-3.0-or-later",
+        "links": [{"type":"GitHub","url":"sknowledge1/Coldplate"},{"type":"Download","url":"https://github.com/sknowledge1/Coldplate/releases"}],
+        "icons": ["Coldplate/icons/scalable/io.github.sknowledge1.Coldplate.svg"],
+        "screenshots" : ["Coldplate/screenshot.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -10405,6 +10576,20 @@
         },
     
         {
+        "name": "DAEX",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"arul28","url":"https://github.com/arul28"}],
+        "license" : "AGPL-3.0",
+        "links": [{"type":"GitHub","url":"arul28/DAEX"},{"type":"Download","url":"https://github.com/arul28/DAEX/releases"}],
+        "icons": ["DAEX/icons/128x128/ade-desktop.png"],
+        "screenshots" : ["DAEX/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
         "name": "DAWN-Science",
     
         "categories": [null],
@@ -10883,6 +11068,22 @@
         },
     
         {
+        "name": "DabbleCAD",
+    
+        "description": "One offline, open-source app for 3D design, laser projects, and depth maps. Tinkercad-style modeling",
+    
+        "categories": ["Graphics"],
+        "authors" : [{"name":"DJMcNewgent","url":"https://github.com/DJMcNewgent"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"DJMcNewgent/DabbleCAD"},{"type":"Download","url":"https://github.com/DJMcNewgent/DabbleCAD/releases"}],
+        "icons": ["DabbleCAD/icons/256x256/dabblecad.png"],
+        "screenshots" : ["DabbleCAD/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
+        },
+    
+        {
         "name": "Dabri",
     
         "description": "<p>A minimalist, privacy-focused desktop application for offline speech-to-text.\n      Converts voice input directly into any active window (editors, browsers, IDEs, AI assistants)\n      using the Whisper model locally for speech recognition.</p>\n<p>For system tray integration on GNOME and automatic typing on Wayland,\n      see the Desktop Environment Support Guide.</p>\n<p>Features:</p>\n<ul>\n  <li>Offline speech-to-text, privacy-first: all processing happens locally</li>\n  <li>Portable AppImage and Flatpak packages</li>\n  <li>Cross-platform support for X11 and Wayland</li>\n  <li>Linux desktop integration with GNOME, KDE, and others</li>\n  <li>GPU and CPU support with Vulkan acceleration and CPU fallback</li>\n  <li>Voice typing or clipboard mode</li>\n  <li>Flexible audio recording with ALSA or PulseAudio/PipeWire</li>\n  <li>Multi-language support, custom hotkey binding, visual notifications</li>\n  <li>Model management: switch between base, small, medium, and large-v3 whisper models via tray or CLI</li>\n</ul>",
@@ -10954,6 +11155,22 @@
         "links": [{"type":"GitHub","url":"darktable-org/darktable"},{"type":"Download","url":"https://github.com/darktable-org/darktable/releases"}],
         "icons": ["Darktable/icons/scalable/darktable.svg"],
         "screenshots" : ["https://www.darktable.org/images/darktable-appdata-darkroom1.jpg"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "DataBeam",
+    
+        "description": "GUI wrapper for croc and sendme",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"vinay-winai","url":"https://github.com/vinay-winai"}],
+        "license" : "AGPL-3.0",
+        "links": [{"type":"GitHub","url":"vinay-winai/DataBeam"},{"type":"Download","url":"https://github.com/vinay-winai/DataBeam/releases"}],
+        "icons": ["DataBeam/icons/128x128/databeam.png"],
+        "screenshots" : ["DataBeam/screenshot.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -11886,6 +12103,20 @@
         },
     
         {
+        "name": "Digisensus_Recorder",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"Digisensus","url":"https://github.com/Digisensus"}],
+        "license" : "GPL-3.0-only",
+        "links": [{"type":"GitHub","url":"Digisensus/digisensus-recorder-linux"},{"type":"Download","url":"https://github.com/Digisensus/digisensus-recorder-linux/releases"}],
+        "icons": ["Digisensus_Recorder/icons/256x256/com.digisensus.recorder.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/Digisensus/digisensus-recorder-linux/v1.6.0/docs/screenshots/main-day.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
         "name": "Digitales_Klassenzimmer",
     
         "description": "HOPP Foundation - Digitales Klassenzimmer",
@@ -11992,6 +12223,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.34"
+        },
+    
+        {
+        "name": "Discratcher",
+    
+        "description": "DVD-R data-side carving and drive-timing calibration studio.",
+    
+        "categories": [null],
+        "authors" : [{"name":"POPCORNBOOM","url":"https://github.com/POPCORNBOOM"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"POPCORNBOOM/Discratcher"},{"type":"Download","url":"https://github.com/POPCORNBOOM/Discratcher/releases"}],
+        "icons": ["Discratcher/icons/128x128/discratcher.png"],
+        "screenshots" : ["Discratcher/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -12629,6 +12876,22 @@
         },
     
         {
+        "name": "Dript",
+    
+        "description": "<p>DRIP&apos;T downloads audio from a link and saves one local file. Paste a link from YouTube, SoundCloud, or any site that yt-dlp supports, pick MP3, WAV, or FLAC, and choose a folder.</p>\n<p>The AppImage bundles yt-dlp and FFmpeg, so the user installs nothing. Files carry the track title as the name and as the title tag, and MP3 and FLAC files include cover art.</p>",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"DOCKPORT","url":"https://github.com/DOCKPORT"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"DOCKPORT/dript"},{"type":"Download","url":"https://github.com/DOCKPORT/dript/releases"}],
+        "icons": ["Dript/icons/632x632/dript.png"],
+        "screenshots" : ["Dript/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "DriveDeck",
     
         "description": "The easiest, most complete way to use OneDrive on Linux",
@@ -12762,6 +13025,22 @@
         "links": [{"type":"GitHub","url":"stenzek/duckstation"},{"type":"Download","url":"https://github.com/stenzek/duckstation/releases"}],
         "icons": ["DuckStation/icons/512x512/org.duckstation.DuckStation.png"],
         "screenshots" : ["DuckStation/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "DucksDrive",
+    
+        "description": "<p>DucksDrive is a modern, lightweight Python (PySide6/Qt6) desktop client and GUI for mounting and managing cloud storage and remote drives via Rclone and FUSE3 on Linux. It brings the Windows Google Drive for Desktop and RaiDrive experience to Linux with a native system tray icon, a floating transfer status panel, and seamless file manager sidebar integration.</p>\n<ul>\n  <li>Floating transfer panel with cloud storage quota, 1-click pause/resume or reconnect, per-file progress bars, transfer\nspeed (MB/s), ETA, and a rolling speed chart.</li>\n  <li>Supports OAuth providers (Google Drive, OneDrive, Dropbox, Box, pCloud), Proton Drive, Backblaze B2, SMB/Samba NAS,\nS3/R2/Wasabi/MinIO, WebDAV, Mega, FTP/SFTP, and end-to-end encrypted vaults (rclone crypt).</li>\n  <li>Live bandwidth limiting (--bwlimit), SSD VFS cache usage meter and 1-click cache cleaner, sleep/wake auto-reconnect,\nDark/Light/Auto theme, and Dolphin/Nautilus context menus &amp; sidebar integration.</li> </ul>",
+    
+        "categories": ["Network"],
+        "authors" : [{"name":"Patopatetico2-lab","url":"https://github.com/Patopatetico2-lab"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"Patopatetico2-lab/ducksdrive"},{"type":"Download","url":"https://github.com/Patopatetico2-lab/ducksdrive/releases"}],
+        "icons": ["DucksDrive/icons/scalable/ducksdrive.svg"],
+        "screenshots" : ["https://raw.githubusercontent.com/Patopatetico2-lab/ducksdrive/v1.1.4/docs/assets/status-popup-active.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -14227,6 +14506,22 @@
         },
     
         {
+        "name": "EtherPK_Client",
+    
+        "description": "Notes, journals and tasks, in a folder of your own or encrypted and synced.",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"appsoftwareltd","url":"https://github.com/appsoftwareltd"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"appsoftwareltd/etherpk-client"},{"type":"Download","url":"https://github.com/appsoftwareltd/etherpk-client/releases"}],
+        "icons": ["EtherPK_Client/icons/512x512/etherpk.png"],
+        "screenshots" : ["EtherPK_Client/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
+        },
+    
+        {
         "name": "EthicalVPN",
     
         "description": "Free VPN access with clear consent and simple desktop controls.",
@@ -14866,6 +15161,22 @@
         },
     
         {
+        "name": "Farrey",
+    
+        "description": "Sticky notes backed by Markdown files",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"allenasat044-prog","url":"https://github.com/allenasat044-prog"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"allenasat044-prog/Farrey"},{"type":"Download","url":"https://github.com/allenasat044-prog/Farrey/releases"}],
+        "icons": ["Farrey/icons/128x128/farrey.png"],
+        "screenshots" : ["Farrey/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "FashionCraft",
     
         "description": "3D garment design and cloth simulation",
@@ -14985,6 +15296,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Fate_UI",
+    
+        "description": "A local-first desktop interface for the Pi coding agent",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"Master0fFate","url":"https://github.com/Master0fFate"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"Master0fFate/fateUI"},{"type":"Download","url":"https://github.com/Master0fFate/fateUI/releases"}],
+        "icons": ["Fate_UI/icons/128x128/fate-ui.png"],
+        "screenshots" : ["Fate_UI/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
         },
     
         {
@@ -15277,6 +15604,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.17"
+        },
+    
+        {
+        "name": "Filepad",
+    
+        "description": "Controller-friendly file browser",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"ryanhossain9797","url":"https://github.com/ryanhossain9797"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"ryanhossain9797/filepad"},{"type":"Download","url":"https://github.com/ryanhossain9797/filepad/releases"}],
+        "icons": ["Filepad/icons/scalable/filepad.svg"],
+        "screenshots" : ["Filepad/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -15735,6 +16078,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.34"
+        },
+    
+        {
+        "name": "Flowie",
+    
+        "description": "A fast, keyboard-first outliner for thinking in lists",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"wesleyel","url":"https://github.com/wesleyel"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"wesleyel/flowie"},{"type":"Download","url":"https://github.com/wesleyel/flowie/releases"}],
+        "icons": ["Flowie/icons/128x128/flowie.spokey.cn.png"],
+        "screenshots" : ["Flowie/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -16704,6 +17063,22 @@
         "links": [{"type":"GitHub","url":"Kilian/fromscratch"},{"type":"Download","url":"https://github.com/Kilian/fromscratch/releases"}],
         "icons": ["FromScratch/icons/128x128/fromscratch.png"],
         "screenshots" : ["FromScratch/screenshot.png"]
+        },
+    
+        {
+        "name": "Frond",
+    
+        "description": "Palm OS emulator",
+    
+        "categories": ["System"],
+        "authors" : [{"name":"roge-rm","url":"https://github.com/roge-rm"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"roge-rm/frond"},{"type":"Download","url":"https://github.com/roge-rm/frond/releases"}],
+        "icons": ["Frond/icons/scalable/frond.svg"],
+        "screenshots" : ["Frond/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.36"
         },
     
         {
@@ -19084,6 +19459,22 @@
         },
     
         {
+        "name": "Harnesst",
+    
+        "description": "Harnesst for macOS, Windows and Linux",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"jr-k","url":"https://github.com/jr-k"}],
+        "license" : "AGPL-3.0",
+        "links": [{"type":"GitHub","url":"jr-k/harnesst"},{"type":"Download","url":"https://github.com/jr-k/harnesst/releases"}],
+        "icons": ["Harnesst/icons/1024x1024/harnesst-desktop.png"],
+        "screenshots" : ["Harnesst/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.36"
+        },
+    
+        {
         "name": "Harnex",
     
         "description": "Harnex — agent harness, desktop edition.",
@@ -19360,6 +19751,22 @@
         },
     
         {
+        "name": "Hermes_Desktop_Pet",
+    
+        "description": "Hermes Desktop Pet — Interactive AI Companion (Electron, Pixi.js, Live2D & Three.js)",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"KarmaSenzu","url":"https://github.com/KarmaSenzu"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"KarmaSenzu/Hermes-Desktop-Pet"},{"type":"Download","url":"https://github.com/KarmaSenzu/Hermes-Desktop-Pet/releases"}],
+        "icons": ["Hermes_Desktop_Pet/icons/512x512/hermes-desktop-pet.png"],
+        "screenshots" : ["Hermes_Desktop_Pet/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
+        },
+    
+        {
         "name": "HeroesProfileUploader",
     
         "description": "Upload Heroes of the Storm replays to heroesprofile.com",
@@ -19421,6 +19828,17 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.32"
+        },
+    
+        {
+        "name": "Hexagon_Call",
+    
+        "categories": [null],
+        "authors" : [{"name":"JMoratelli","url":"https://github.com/JMoratelli"}],
+        "license" : "GPL-3.0-or-later",
+        "links": [{"type":"GitHub","url":"JMoratelli/HexagonCall"},{"type":"Download","url":"https://github.com/JMoratelli/HexagonCall/releases"}],
+        "icons": ["Hexagon_Call/icons/512x512/janela.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/JMoratelli/HexagonCall/main/docs/telas/en/chamadas.png"]
         },
     
         {
@@ -19735,6 +20153,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.25"
+        },
+    
+        {
+        "name": "HookEcho",
+    
+        "description": "Advanced NEXRAD weather radar viewer",
+    
+        "categories": ["Science"],
+        "authors" : [{"name":"d4vid87","url":"https://github.com/d4vid87"}],
+        "license" : "GPL-3.0-only",
+        "links": [{"type":"GitHub","url":"d4vid87/hookecho"},{"type":"Download","url":"https://github.com/d4vid87/hookecho/releases"}],
+        "icons": ["HookEcho/icons/128x128/hookecho.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/d4vid87/hookecho/main/docs/shots/alltilts.jpg"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -20346,6 +20780,22 @@
         "links": [{"type":"GitHub","url":"web-casa/ImgConvert"},{"type":"Download","url":"https://github.com/web-casa/ImgConvert/releases"}],
         "icons": ["ImgConvert/icons/128x128/imgconvert.png"],
         "screenshots" : ["ImgConvert/screenshot.png"]
+        },
+    
+        {
+        "name": "Immuch360",
+    
+        "description": "<p>Immuch360 Desktop is the computer version of Immuch360, a media app for 360° photos and videos and for flat\n      ones: the timeline and albums of your Immich server, the folders of the computer, SMB, WebDAV and DLNA shares and\n      Plex, Jellyfin and Emby servers, in one window.</p>",
+    
+        "categories": ["Graphics"],
+        "authors" : [{"name":"freeKC","url":"https://github.com/freeKC"}],
+        "license" : "AGPL-3.0-only",
+        "links": [{"type":"GitHub","url":"freeKC/Immuch360"},{"type":"Download","url":"https://github.com/freeKC/Immuch360/releases"}],
+        "icons": ["Immuch360/icons/128x128/com.aprogsys.immuch360.png"],
+        "screenshots" : ["Immuch360/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -21025,6 +21475,22 @@
         },
     
         {
+        "name": "JamLoom",
+    
+        "description": "<p>JamLoom is a native accompaniment workbench for practicing chord progressions.\n      Choose a progression from the library or edit your own chord chart, then\n      play bass, drums and guitar with style-specific patterns and effects.</p>\n<ul>\n  <li>Browse progressions by style and transpose them to your key</li>\n  <li>Edit chords and sections, choose guitar strumming or arpeggios, and shape instrument tones</li>\n  <li>Practice with playback, looping and per-instrument mixing; export MIDI, WAV and PDF</li>\n  <li>Professional adds saving and opening portable JamLoom projects</li>\n</ul>",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"hannes-wan","url":"https://github.com/hannes-wan"}],
+        "license" : "LicenseRef-ProprietaryLicenseRef-Proprietary",
+        "links": [{"type":"GitHub","url":"hannes-wan/jamloom-official"},{"type":"Download","url":"https://github.com/hannes-wan/jamloom-official/releases"}],
+        "icons": ["JamLoom/icons/256x256/jamloom.png"],
+        "screenshots" : ["JamLoom/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "James",
     
         "description": "HTTP/HTTPS proxy built in Electron and React",
@@ -21128,6 +21594,22 @@
         },
     
         {
+        "name": "JasperEngine",
+    
+        "description": "Build cross-platform 2D/3D games with Lua or C++",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"Arakuma-Studio","url":"https://github.com/Arakuma-Studio"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"Arakuma-Studio/JasperEngine"},{"type":"Download","url":"https://github.com/Arakuma-Studio/JasperEngine/releases"}],
+        "icons": ["JasperEngine/icons/128x128/jasperengine-editor.png"],
+        "screenshots" : ["JasperEngine/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "JayJay",
     
         "description": "Native desktop client for Jujutsu version control",
@@ -21227,6 +21709,22 @@
         "links": [{"type":"GitHub","url":"luginf/JiV-881-synth"},{"type":"Download","url":"https://github.com/luginf/JiV-881-synth/releases"}],
         "icons": ["JiV-881-synth/icons/192x192/jiv-881.png"],
         "screenshots" : ["JiV-881-synth/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Jiyue",
+    
+        "description": "<p>Jiyue is a local-first Markdown note-taking app built with Rust and GPUI. Your notes stay as plain Markdown files in normal folders on your disk, with live preview, wikilinks, backlinks, knowledge graph, full-text CJK/English search, local version history, and S3/WebDAV sync.</p>",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"limitcool","url":"https://github.com/limitcool"}],
+        "license" : "Apache-2.0 OR MIT",
+        "links": [{"type":"GitHub","url":"limitcool/jiyue"},{"type":"Download","url":"https://github.com/limitcool/jiyue/releases"}],
+        "icons": ["Jiyue/icons/128x128/jiyue.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/limitcool/jiyue/main/docs/images/hero-ink.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -21799,6 +22297,22 @@
         },
     
         {
+        "name": "Kapture",
+    
+        "description": "Kapture — Wireshark for Kafka events",
+    
+        "categories": [null],
+        "authors" : [{"name":"conduktor","url":"https://github.com/conduktor"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"conduktor/kapture"},{"type":"Download","url":"https://github.com/conduktor/kapture/releases"}],
+        "icons": ["Kapture/icons/128x128/kapture.png"],
+        "screenshots" : ["Kapture/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "KarPur",
     
         "description": "Play KarPur on Linux",
@@ -22071,6 +22585,22 @@
         },
     
         {
+        "name": "Kensidian",
+    
+        "description": "A lightweight Obsidian-style Markdown note-taking app",
+    
+        "categories": [null],
+        "authors" : [{"name":"candrasp","url":"https://github.com/candrasp"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"candrasp/Kensidian"},{"type":"Download","url":"https://github.com/candrasp/Kensidian/releases"}],
+        "icons": ["Kensidian/icons/128x128/kensidian.png"],
+        "screenshots" : ["Kensidian/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "Kerminal",
     
         "description": "Modern Terminal Emulator & SSH Manager",
@@ -22312,6 +22842,22 @@
         },
     
         {
+        "name": "KimiVibe",
+    
+        "description": "KimiVibe Desktop App",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"deepvibe-eu","url":"https://github.com/deepvibe-eu"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"deepvibe-eu/KimiVibe"},{"type":"Download","url":"https://github.com/deepvibe-eu/KimiVibe/releases"}],
+        "icons": ["KimiVibe/icons/128x128/kimivibe.png"],
+        "screenshots" : ["KimiVibe/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
         "name": "Kimitzu-Client",
     
         "description": "Kimitzu Client",
@@ -22534,6 +23080,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.25"
+        },
+    
+        {
+        "name": "KlausVibe",
+    
+        "description": "KlausVibe Desktop App",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"deepvibe-eu","url":"https://github.com/deepvibe-eu"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"deepvibe-eu/KlausVibe"},{"type":"Download","url":"https://github.com/deepvibe-eu/KlausVibe/releases"}],
+        "icons": ["KlausVibe/icons/128x128/klausvibe.png"],
+        "screenshots" : ["KlausVibe/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
         },
     
         {
@@ -23418,6 +23980,22 @@
         "links": [{"type":"GitHub","url":"azagaya/laigter"},{"type":"Download","url":"https://github.com/azagaya/laigter/releases"}],
         "icons": ["Laigter/icons/256x256/laigter.png"],
         "screenshots" : ["Laigter/screenshot.png"]
+        },
+    
+        {
+        "name": "LamaVibe",
+    
+        "description": "LamaVibe Desktop App",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"deepvibe-eu","url":"https://github.com/deepvibe-eu"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"deepvibe-eu/LamaVibe"},{"type":"Download","url":"https://github.com/deepvibe-eu/LamaVibe/releases"}],
+        "icons": ["LamaVibe/icons/128x128/lamavibe.png"],
+        "screenshots" : ["LamaVibe/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
         },
     
         {
@@ -24941,6 +25519,22 @@
         },
     
         {
+        "name": "LoriCAD",
+    
+        "description": "LoriCAD, a 2D CAD program",
+    
+        "categories": ["Graphics"],
+        "authors" : [{"name":"OpenEngineeringSoftware","url":"https://github.com/OpenEngineeringSoftware"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"OpenEngineeringSoftware/LoriCAD"},{"type":"Download","url":"https://github.com/OpenEngineeringSoftware/LoriCAD/releases"}],
+        "icons": ["LoriCAD/icons/128x128/loricad.png"],
+        "screenshots" : ["LoriCAD/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "LosslessCut",
     
         "description": "The swiss army knife of lossless video/audio editing",
@@ -25120,6 +25714,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.34"
+        },
+    
+        {
+        "name": "Lugforth",
+    
+        "description": "Forth interpreter",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"luginf","url":"https://github.com/luginf"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"luginf/lugforth"},{"type":"Download","url":"https://github.com/luginf/lugforth/releases"}],
+        "icons": ["Lugforth/icons/256x256/lugforth.png"],
+        "screenshots" : ["Lugforth/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.27"
         },
     
         {
@@ -25710,6 +26320,17 @@
         },
     
         {
+        "name": "MacroHard_Todo",
+    
+        "categories": [null],
+        "authors" : [{"name":"lei-ctyh","url":"https://github.com/lei-ctyh"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"lei-ctyh/MacroHardTodo"},{"type":"Download","url":"https://github.com/lei-ctyh/MacroHardTodo/releases"}],
+        "icons": ["MacroHard_Todo/icons/128x128/macrohard-todo.png"],
+        "screenshots" : ["MacroHard_Todo/screenshot.png"]
+        },
+    
+        {
         "name": "Maestro",
     
         "description": "Maestro hones fractured attention into focused intent.",
@@ -25951,6 +26572,22 @@
         "links": [{"type":"GitHub","url":"surPoudel/make-my-figure"},{"type":"Download","url":"https://github.com/surPoudel/make-my-figure/releases"}],
         "icons": ["Make_My_Figure/icons/256x256/makemyfigure.png"],
         "screenshots" : ["Make_My_Figure/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "MakroPlus",
+    
+        "description": "Keyboard, mouse and touchpad shortcuts, multi-app workflows and clipboard",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"yafermys","url":"https://github.com/yafermys"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"yafermys/MakroPlus"},{"type":"Download","url":"https://github.com/yafermys/MakroPlus/releases"}],
+        "icons": ["MakroPlus/icons/256x256/makroplus.png"],
+        "screenshots" : ["MakroPlus/screenshot.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -26792,6 +27429,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.39"
+        },
+    
+        {
+        "name": "MeetMind",
+    
+        "description": "Records your computer's audio and microphone during online meetings, transcribes them and writes meeting notes.",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"aslahtp","url":"https://github.com/aslahtp"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"aslahtp/meetmind"},{"type":"Download","url":"https://github.com/aslahtp/meetmind/releases"}],
+        "icons": ["MeetMind/icons/1024x1024/meetmind.png"],
+        "screenshots" : ["MeetMind/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.28"
         },
     
         {
@@ -27726,6 +28379,22 @@
         },
     
         {
+        "name": "MiniVibe",
+    
+        "description": "MiniVibe Desktop App",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"deepvibe-eu","url":"https://github.com/deepvibe-eu"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"deepvibe-eu/MiniVibe"},{"type":"Download","url":"https://github.com/deepvibe-eu/MiniVibe/releases"}],
+        "icons": ["MiniVibe/icons/128x128/minivibe.png"],
+        "screenshots" : ["MiniVibe/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
         "name": "MiniZinc_IDE",
     
         "categories": ["Science"],
@@ -28565,6 +29234,22 @@
         },
     
         {
+        "name": "MosaicSaver",
+    
+        "description": "<p>Mosaic Saver shows one of your photos, then zooms into it endlessly. The photo becomes\n      pixelated and each &quot;pixel&quot; turns into another of your photos with a matching color.\n      One of them fills the screen at the end of the zoom, and the journey goes on.</p>\n<p>A getting-started assistant asks for your photo folder; the screen saver then starts\n      by itself when the computer is idle (Wayland, GNOME and X11, nothing else to install).\n      Interface in 10 languages, multi-monitor support, low CPU and GPU load.</p>\n<p>Free for non-commercial use and for charitable organizations (PolyForm Noncommercial 1.0.0).</p>",
+    
+        "categories": ["Settings"],
+        "authors" : [{"name":"TerreFroide","url":"https://github.com/TerreFroide"}],
+        "license" : "LicenseRef-proprietary=https://polyformproject.org/licenses/noncommercial/1.0.0/",
+        "links": [{"type":"GitHub","url":"TerreFroide/mosaicsaver"},{"type":"Download","url":"https://github.com/TerreFroide/mosaicsaver/releases"}],
+        "icons": ["MosaicSaver/icons/256x256/mosaicsaver.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/TerreFroide/mosaicsaver/main/docs/screenshot-1.jpg"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "Motrix",
     
         "description": "A full-featured download manager",
@@ -28840,7 +29525,7 @@
         {
         "name": "MuseLink",
     
-        "description": "MuseLink remotely connects Muse to authorized files across multiple Windows, Linux, and macOS devices, plus optional Windows sandboxed commands.",
+        "description": "MuseLink remotely connects multiple Muses to authorized files across Windows, Linux, and macOS devices with per-Muse tokens, folder-tree scoping, and optional Windows sandboxed commands.",
     
         "categories": [null],
         "authors" : [{"name":"Aenvo","url":"https://github.com/Aenvo"}],
@@ -29837,14 +30522,14 @@
         {
         "name": "Network_Monitor",
     
-        "description": "Per-application network monitor with blocking",
+        "description": "Netlink-based per-application network monitor with usage and blocking",
     
         "categories": ["Network"],
         "authors" : [{"name":"AsemShahen","url":"https://github.com/AsemShahen"}],
         "license" : "GPL-3.0-or-later",
         "links": [{"type":"GitHub","url":"AsemShahen/NetworkMonitor"},{"type":"Download","url":"https://github.com/AsemShahen/NetworkMonitor/releases"}],
         "icons": ["Network_Monitor/icons/256x256/network-monitor.png"],
-        "screenshots" : ["Network_Monitor/screenshot.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/AsemShahen/NetworkMonitor/main/docs/screenshots/live-english.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.34"
@@ -31139,6 +31824,17 @@
         },
     
         {
+        "name": "Ocarina_Journal",
+    
+        "categories": [null],
+        "authors" : [{"name":"KeyErrorFinn","url":"https://github.com/KeyErrorFinn"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"KeyErrorFinn/ocarina-journal"},{"type":"Download","url":"https://github.com/KeyErrorFinn/ocarina-journal/releases"}],
+        "icons": ["Ocarina_Journal/icons/128x128/ocarina-journal.png"],
+        "screenshots" : ["Ocarina_Journal/screenshot.png"]
+        },
+    
+        {
         "name": "Octa",
     
         "description": "Multi-format data viewer and editor",
@@ -31243,6 +31939,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Off_Grid_AI_Desktop",
+    
+        "description": "Off Grid AI — a private, local-first AI that runs open models (text, vision, image, voice) entirely on your device. No cloud, no accounts. Anonymous usage data and crash reports only if you turn them on.",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"off-grid-ai","url":"https://github.com/off-grid-ai"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"off-grid-ai/OGAD"},{"type":"Download","url":"https://github.com/off-grid-ai/OGAD/releases"}],
+        "icons": ["Off_Grid_AI_Desktop/icons/512x512/off-grid-ai.png"],
+        "screenshots" : ["Off_Grid_AI_Desktop/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.39"
         },
     
         {
@@ -31834,6 +32546,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.32"
+        },
+    
+        {
+        "name": "OpenBar",
+    
+        "description": "Dynamic Island for Linux",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"wrr-studio","url":"https://github.com/wrr-studio"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"wrr-studio/OpenBar"},{"type":"Download","url":"https://github.com/wrr-studio/OpenBar/releases"}],
+        "icons": ["OpenBar/icons/128x128/Openbar.png"],
+        "screenshots" : ["OpenBar/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -32700,6 +33428,22 @@
         },
     
         {
+        "name": "OpenTakeoff",
+    
+        "description": "Construction takeoff and estimating",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"Kentucky-ai","url":"https://github.com/Kentucky-ai"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"Kentucky-ai/opentakeoff"},{"type":"Download","url":"https://github.com/Kentucky-ai/opentakeoff/releases"}],
+        "icons": ["OpenTakeoff/icons/128x128/opentakeoff.png"],
+        "screenshots" : ["OpenTakeoff/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "OpenTerm5",
     
         "description": "Open-source, cross-platform desktop trading terminal for MetaTrader 5 accounts, with a trade copier, risk-based orders and a webhook signal API.",
@@ -32713,6 +33457,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.25"
+        },
+    
+        {
+        "name": "OpenTick",
+    
+        "description": "Open-source TickTick-style task manager",
+    
+        "categories": [null],
+        "authors" : [{"name":"JebbyCodes","url":"https://github.com/JebbyCodes"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"JebbyCodes/OpenTick"},{"type":"Download","url":"https://github.com/JebbyCodes/OpenTick/releases"}],
+        "icons": ["OpenTick/icons/128x128/opentick.png"],
+        "screenshots" : ["OpenTick/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -32902,6 +33662,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Open_Game_Master",
+    
+        "description": "Desktop client for Open Game Master: connect to any server, or play fully offline",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"Lebbitheplow","url":"https://github.com/Lebbitheplow"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"Lebbitheplow/open-game-master-client"},{"type":"Download","url":"https://github.com/Lebbitheplow/open-game-master-client/releases"}],
+        "icons": ["Open_Game_Master/icons/1024x1024/open-game-master-client.png"],
+        "screenshots" : ["Open_Game_Master/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.38"
         },
     
         {
@@ -33434,6 +34210,22 @@
         "links": [{"type":"GitHub","url":"DropSnorz/OwlPlug"},{"type":"Download","url":"https://github.com/DropSnorz/OwlPlug/releases"}],
         "icons": ["OwlPlug/icons/512x512/owlplug.png"],
         "screenshots" : ["OwlPlug/screenshot.png"]
+        },
+    
+        {
+        "name": "OwnBase",
+    
+        "description": "OwnBase — self-hosted team chat",
+    
+        "categories": ["Network"],
+        "authors" : [{"name":"Blazeiscoding","url":"https://github.com/Blazeiscoding"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"Blazeiscoding/OwnBase"},{"type":"Download","url":"https://github.com/Blazeiscoding/OwnBase/releases"}],
+        "icons": ["OwnBase/icons/256x256/ownbase.png"],
+        "screenshots" : ["OwnBase/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
         },
     
         {
@@ -34264,6 +35056,22 @@
         "links": [{"type":"GitHub","url":"NEA1971/PanePilot"},{"type":"Download","url":"https://github.com/NEA1971/PanePilot/releases"}],
         "icons": ["PanePilot/icons/scalable/panepilot.svg"],
         "screenshots" : ["https://raw.githubusercontent.com/NEA1971/PanePilot/main/docs/screenshots/main.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Paneless",
+    
+        "description": "Paneless 1.0.0-beta.8",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"Stiviemain","url":"https://github.com/Stiviemain"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"Stiviemain/paneless"},{"type":"Download","url":"https://github.com/Stiviemain/paneless/releases"}],
+        "icons": ["Paneless/icons/256x256/PanelessApp.png"],
+        "screenshots" : ["Paneless/screenshot.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -35151,6 +35959,22 @@
         },
     
         {
+        "name": "PhotoPane",
+    
+        "description": "Lightweight image editor",
+    
+        "categories": ["Graphics"],
+        "authors" : [{"name":"sokoloff-rv","url":"https://github.com/sokoloff-rv"}],
+        "license" : "AGPL-3.0",
+        "links": [{"type":"GitHub","url":"sokoloff-rv/photopane"},{"type":"Download","url":"https://github.com/sokoloff-rv/photopane/releases"}],
+        "icons": ["PhotoPane/icons/128x128/photopane.png"],
+        "screenshots" : ["PhotoPane/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "PhotoQt",
     
         "description": "View and manage images",
@@ -35395,6 +36219,22 @@
         "links": [{"type":"GitHub","url":"HACKERALERT/Picocrypt"},{"type":"Download","url":"https://github.com/HACKERALERT/Picocrypt/releases"}],
         "icons": ["Picocrypt/icons/scalable/picocrypt.svg"],
         "screenshots" : ["Picocrypt/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
+        "name": "Picondo",
+    
+        "description": "<p>Picondo is a modern ham radio logging application designed for amateur radio operators.\n            It supports contest logging, POTA/SOTA activations, DX operations, and digital modes like FT8.</p>\n<p>Features:</p>\n<ul>\n  <li>Comprehensive QSO logging with SQLite database</li>\n  <li>Contest support with Cabrillo export</li>\n  <li>POTA and SOTA activation tracking</li>\n  <li>DX cluster integration</li>\n  <li>Digital mode support (FT8, WSJT-X integration)</li>\n  <li>Radio control via hamlib (CAT interface)</li>\n  <li>Modern JavaFX user interface</li>\n</ul>",
+    
+        "categories": ["Utility"],
+        "authors" : null,
+        "license" : "LicenseRef-proprietary",
+        "links": [{"type":"Download","url":"https://www.connectina.co.uk/picondo/downloads/Picondo-latest-x86_64.AppImage"}],
+        "icons": ["Picondo/icons/128x128/uk.co.connectina.Picondo.png"],
+        "screenshots" : ["https://www.connectina.co.uk/picondo/screenshots/main-window.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.34"
@@ -37246,6 +38086,22 @@
         },
     
         {
+        "name": "Psiche",
+    
+        "description": "Write books in Markdown, with their history in Git",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"davide-truzzi","url":"https://github.com/davide-truzzi"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"davide-truzzi/psiche"},{"type":"Download","url":"https://github.com/davide-truzzi/psiche/releases"}],
+        "icons": ["Psiche/icons/256x256/psiche.png"],
+        "screenshots" : ["Psiche/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.17"
+        },
+    
+        {
         "name": "PsyMP3",
     
         "description": "Audio player with FFT visualization",
@@ -37362,6 +38218,22 @@
         "links": [{"type":"GitHub","url":"pulsedownloader/releases"},{"type":"Download","url":"https://github.com/pulsedownloader/releases/releases"}],
         "icons": ["Pulse/icons/128x128/pulse.png"],
         "screenshots" : ["Pulse/screenshot.png"]
+        },
+    
+        {
+        "name": "PulseOffice",
+    
+        "description": "Documents, spreadsheets and presentations",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"pulseoffice","url":"https://github.com/pulseoffice"}],
+        "license" : "GPL-3.0-only",
+        "links": [{"type":"GitHub","url":"pulseoffice/pulseoffice"},{"type":"Download","url":"https://github.com/pulseoffice/pulseoffice/releases"}],
+        "icons": ["PulseOffice/icons/1024x1024/io.pulseoffice.PulseOffice.png"],
+        "screenshots" : ["https://pulseoffice.github.io/assets/ledger.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
         },
     
         {
@@ -37985,6 +38857,22 @@
         },
     
         {
+        "name": "Qenna_Writer",
+    
+        "description": "Write books, build worlds, map stories",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"Pedrovskigg","url":"https://github.com/Pedrovskigg"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"Pedrovskigg/qenna-writer"},{"type":"Download","url":"https://github.com/Pedrovskigg/qenna-writer/releases"}],
+        "icons": ["Qenna_Writer/icons/256x256/qenna-writer.png"],
+        "screenshots" : ["Qenna_Writer/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "Qfsm",
     
         "description": "Qt Finite State Machine Designer",
@@ -38182,6 +39070,22 @@
         "links": null,
         "icons": ["Quark/icons/128x128/quark.png"],
         "screenshots" : ["Quark/screenshot.png"]
+        },
+    
+        {
+        "name": "Quartz",
+    
+        "description": "Quartz — a free, open-source knowledge base for Markdown vaults",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"Quartz-Maker","url":"https://github.com/Quartz-Maker"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"Quartz-Maker/Quartz"},{"type":"Download","url":"https://github.com/Quartz-Maker/Quartz/releases"}],
+        "icons": ["Quartz/icons/512x512/quartz.png"],
+        "screenshots" : ["Quartz/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
         },
     
         {
@@ -38493,6 +39397,22 @@
         "links": [{"type":"GitHub","url":"lhy0403/Qv2ray"},{"type":"Download","url":"https://github.com/lhy0403/Qv2ray/releases"}],
         "icons": ["Qv2ray/icons/256x256/Qv2ray.png"],
         "screenshots" : ["Qv2ray/screenshot.png"]
+        },
+    
+        {
+        "name": "Qwarks_Awakening",
+    
+        "description": "Build and play your own Ratchet & Clank games",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"undecuple","url":"https://github.com/undecuple"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"undecuple/qwarks-awakening"},{"type":"Download","url":"https://github.com/undecuple/qwarks-awakening/releases"}],
+        "icons": ["Qwarks_Awakening/icons/256x256/qwarks-awakening.png"],
+        "screenshots" : ["Qwarks_Awakening/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
         },
     
         {
@@ -39814,6 +40734,22 @@
         },
     
         {
+        "name": "Rendu",
+    
+        "description": "Lightweight desktop Markdown viewer",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"kashioka","url":"https://github.com/kashioka"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"kashioka/Rendu"},{"type":"Download","url":"https://github.com/kashioka/Rendu/releases"}],
+        "icons": ["Rendu/icons/128x128/rendu.png"],
+        "screenshots" : ["Rendu/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "Replay_Altar",
     
         "description": "Warcraft III replay coach",
@@ -40879,6 +41815,22 @@
         },
     
         {
+        "name": "SAS_MAS_Scorer",
+    
+        "description": "SAS Micro Analytic Score Module Scorer Application",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"sassoftware","url":"https://github.com/sassoftware"}],
+        "license" : "Apache-2.0",
+        "links": [{"type":"GitHub","url":"sassoftware/sas-mas-scorer"},{"type":"Download","url":"https://github.com/sassoftware/sas-mas-scorer/releases"}],
+        "icons": ["SAS_MAS_Scorer/icons/512x512/mas-scorer.png"],
+        "screenshots" : ["SAS_MAS_Scorer/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
+        },
+    
+        {
         "name": "SBLauncher",
     
         "description": "Minecraft Launcher - see https://launcher.samboycoding.me",
@@ -41282,6 +42234,22 @@
         "links": [{"type":"GitHub","url":"aralozaltin/sshfire"},{"type":"Download","url":"https://github.com/aralozaltin/sshfire/releases"}],
         "icons": ["SSHFire/icons/128x128/ssh-istemci.png"],
         "screenshots" : ["SSHFire/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "SSHSpan",
+    
+        "description": "SSH Key Manager - Cross-platform SSH key management with Bitwarden sync",
+    
+        "categories": [null],
+        "authors" : [{"name":"AGSQ11","url":"https://github.com/AGSQ11"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"AGSQ11/SSHSpan"},{"type":"Download","url":"https://github.com/AGSQ11/SSHSpan/releases"}],
+        "icons": ["SSHSpan/icons/128x128/sshspan.png"],
+        "screenshots" : ["SSHSpan/screenshot.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -42173,6 +43141,38 @@
         },
     
         {
+        "name": "Sepio",
+    
+        "description": "多 AI 协作桌面应用：Claude Code、Codex、Gemini、DeepSeek 等在同一个空间里讨论、分工，一起修改同一个文件夹，可导入其他 AI 软件里的对话接着做",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"xxxpixel-x","url":"https://github.com/xxxpixel-x"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"xxxpixel-x/sepio"},{"type":"Download","url":"https://github.com/xxxpixel-x/sepio/releases"}],
+        "icons": ["Sepio/icons/512x512/agenda.png"],
+        "screenshots" : ["Sepio/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
+        },
+    
+        {
+        "name": "Seqora",
+    
+        "description": "A local-first database desktop workbench",
+    
+        "categories": ["Development"],
+        "authors" : null,
+        "license" : null,
+        "links": [{"type":"Download","url":"https://releases.seqora.dev/latest/linux/appimage"}],
+        "icons": ["Seqora/icons/128x128/seqora.png"],
+        "screenshots" : ["Seqora/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "SerialArm-Core",
     
         "description": "SerialArm-Core native control and desktop workbench with optional ROS2 adapters",
@@ -42922,6 +43922,21 @@
         },
     
         {
+        "name": "SilexNib",
+    
+        "description": "<p>Silex (SilexNib) is a 100% pure-native, offline-first personal knowledge base,\n      e-book reader, PDF annotator, and physical page-by-page handwriting notebook\n      across Linux, macOS, iPad, and iPhone — built with a shared C++20 core, zero\n      Electron, zero WebView, 5.1x lower RAM than Electron, zero accounts, zero\n      telemetry, and completely free forever.</p>\n<p>Core capabilities in one clean local vault (zero hidden .silex config folders):</p>\n<ul>\n  <li>Pure-Native Markdown Live Preview and Daily Notes: GFM tables, callouts, [[wikilinks]] with automatic link updates\non file and folder renames, Tasks Rollup, syntax highlighting for 26+ languages, portable ./&lt;note&gt;.assets/ bundles, year-archived Daily Notes (00_journal/YYYY/YYYY-MM-DD.md), and borderless companion .snb handwriting sketches rendered directly below notes.</li>\n  <li>Built-In Books Library and Pure-Native EPUB 2/3 + PDF Editor: Browse books by All, Reading, Folders, Authors, Format,\nor Language with 2-tier cover caching; open EPUB 2/3 books in 0.31 ms without WebView with 5 paper themes (including Soft Dark), collapsible TOC, #fragment bookmarks, and one-click Quote-to-Note; annotate ISO 32000-1 PDFs natively via PDFium (highlights, sticky notes, FreeText, vector /Ink, page organizer) with zero sidecars.</li>\n  <li>Physical Page-by-Page Handwriting Notebooks (*.snb/ + ILP1): Fixed A5, B5, A4, and iPad 3:4 paper presets with mouse/keyboard\nediting on desktop and Metal Apple Pencil ink on iPad, one-click export to multi-page vector PDF and Xournal++ (.xopp), and an open CC0 1.0 Public Domain binary specification with C99 single-header SDKs and Python CLI.</li>\n  <li>Headless SSH Terminal Mode (silex -cli): Strictly read-only terminal vault browser with zero X11/Wayland dependency,\nGUI-style mouse clicks and drag-to-copy (OSC 52 + local clipboard), retro D-Pad navigation, Books folder picker and EPUB TOC, SSH-probed two-layer graphics (Kitty native pixels and pure UTF-8 Sextant/Quadrant/Braille), and a built-in 5-language collapsible Manual.</li>\n  <li>Zero-Server mTLS 1.3 LAN and Tailscale Sync: Pair Linux, macOS, iPad, and iPhone directly via one-time QR codes\nwith SHA-256 certificate pinning, sub-400 ms QuickPush, monotonic CRDT handwriting merging, black-hole deletion protection, and optional systemd background sync daemon (silex-syncd).</li>\n  <li>Multilingual UI: Strictly available in English, Taiwan Traditional Chinese (zh-TW), Japanese, Korean, and German,\nwith full UTF-8 note content support and native CJK IME (Fcitx5) compatibility.</li> </ul>",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"keithxc","url":"https://github.com/keithxc"}],
+        "license" : "LicenseRef-proprietary",
+        "links": [{"type":"GitHub","url":"keithxc/silexnib"},{"type":"Download","url":"https://github.com/keithxc/silexnib/releases"}],
+        "icons": ["SilexNib/icons/scalable/silex.svg"],
+        "screenshots" : ["https://keithxc.github.io/silexnib/assets/hero-ecosystem.png"],
+        "libc": "bundled",
+        "self_contained": true
+        },
+    
+        {
         "name": "SiliconSneaker",
     
         "description": "View runs from your Garmin brand watch",
@@ -43416,6 +44431,17 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.34"
+        },
+    
+        {
+        "name": "Skills_Hub",
+    
+        "categories": [null],
+        "authors" : [{"name":"qufei1993","url":"https://github.com/qufei1993"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"qufei1993/skills-hub"},{"type":"Download","url":"https://github.com/qufei1993/skills-hub/releases"}],
+        "icons": ["Skills_Hub/icons/128x128/app.png"],
+        "screenshots" : ["Skills_Hub/screenshot.png"]
         },
     
         {
@@ -44577,6 +45603,22 @@
         },
     
         {
+        "name": "SplatCraft",
+    
+        "description": "Cross-platform Gaussian Splatting studio",
+    
+        "categories": ["Graphics"],
+        "authors" : [{"name":"fabianfreund","url":"https://github.com/fabianfreund"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"fabianfreund/SplatCraft"},{"type":"Download","url":"https://github.com/fabianfreund/SplatCraft/releases"}],
+        "icons": ["SplatCraft/icons/1024x1024/splatcraft.png"],
+        "screenshots" : ["SplatCraft/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.28"
+        },
+    
+        {
         "name": "Splitlane",
     
         "description": "Native terminal workspace for coding agents",
@@ -45105,6 +46147,22 @@
         },
     
         {
+        "name": "StellarVisor",
+    
+        "description": "A very light reader and editor for your files",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"estebanarosemena","url":"https://github.com/estebanarosemena"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"estebanarosemena/StellarVisor"},{"type":"Download","url":"https://github.com/estebanarosemena/StellarVisor/releases"}],
+        "icons": ["StellarVisor/icons/128x128/stellarvisor.png"],
+        "screenshots" : ["StellarVisor/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "Stellarium",
     
         "description": "<p>Stellarium renders 3D photo-realistic skies in real time with OpenGL. It displays stars, constellations, planets and nebulae, and has many other features including multiple panoramic landscapes, fog, light pollution simulation and a built-in scripting engine.</p>\n<p>Stellarium comes with a star catalogue of about 600 thousand stars and it is possible to download extra catalogues with up to 210 million stars.</p>\n<p>Stellarium has multiple sky cultures - see the constellations from the traditions of Polynesian, Inuit, Navajo, Korean, Lakota, Egyptian and Chinese astronomers, as well as the traditional Western constellations.</p>\n<p>It is also possible to visit other planets in the solar system - see what the sky looked like to the Apollo astronauts, or what the rings of Saturn looks like from Titan.</p>",
@@ -45299,6 +46357,22 @@
         },
     
         {
+        "name": "Story_Loom",
+    
+        "description": "<p>Write scripts in Fountain or Final Draft XML, assign 12 distinct local voices across characters, run offline multi-character table reads with active-line follow, and export searchable Courier Prime PDFs and 24 kHz WAV audio without cloud uploads.</p>",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"hannes-wan","url":"https://github.com/hannes-wan"}],
+        "license" : "LicenseRef-ProprietaryLicenseRef-Proprietary",
+        "links": [{"type":"GitHub","url":"hannes-wan/story-loom-official"},{"type":"Download","url":"https://github.com/hannes-wan/story-loom-official/releases"}],
+        "icons": ["Story_Loom/icons/256x256/story-loom.png"],
+        "screenshots" : ["Story_Loom/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "Storytel-Player",
     
         "description": "Storytel Unofficial Player - Storytel audiobook player for desktop",
@@ -45367,6 +46441,22 @@
         "links": [{"type":"GitHub","url":"hperrin/stream-overlay"},{"type":"Download","url":"https://github.com/hperrin/stream-overlay/releases"}],
         "icons": ["Stream.Overlay/icons/512x512/stream-overlay.png"],
         "screenshots" : ["Stream.Overlay/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
+        },
+    
+        {
+        "name": "StreamHub",
+    
+        "description": "A desktop wrapper that hosts the official streaming websites (Netflix, Prime Video, Disney+, Max, Hulu, YouTube) behind one unified UI. Playback stays on each service’s own site using its own DRM.",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"pl0xuee","url":"https://github.com/pl0xuee"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"pl0xuee/StreamHub"},{"type":"Download","url":"https://github.com/pl0xuee/StreamHub/releases"}],
+        "icons": ["StreamHub/icons/512x512/streamhub.png"],
+        "screenshots" : ["StreamHub/screenshot.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.25"
@@ -45493,6 +46583,19 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Strength_Coach_for_Garmin",
+    
+        "description": "<p>Plug in your Garmin watch and your activities are imported, analyzed and turned into your next workout, which goes back to the watch. It works offline and keeps your data in a local file.</p>\n<ul>\n  <li>Progression suggestions from a rep range and a weight increment per exercise</li>\n  <li>Personal records, estimated 1RM and history of every exercise</li>\n  <li>Workout editor and planning calendar</li>\n  <li>Heart rate, laps and GPS map of cardio activities</li>\n  <li>Optional sync with Garmin Connect</li>\n</ul>\n<p>This is an independent, unofficial project, not affiliated with or endorsed by Garmin Ltd. or its subsidiaries.</p>",
+    
+        "categories": [null],
+        "authors" : [{"name":"Emiliopg91","url":"https://github.com/Emiliopg91"}],
+        "license" : "GPL-3.0-or-later",
+        "links": [{"type":"GitHub","url":"Emiliopg91/strength-coach-for-garmin"},{"type":"Download","url":"https://github.com/Emiliopg91/strength-coach-for-garmin/releases"}],
+        "icons": ["Strength_Coach_for_Garmin/icons/128x128/strength-coach-for-garmin.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot1.png"]
         },
     
         {
@@ -46532,6 +47635,22 @@
         },
     
         {
+        "name": "SystemTrayMenu",
+    
+        "description": "<p>SystemTrayMenu shows a folder and its subfolders as a menu from the system tray. Open files, programs and\n      links with a click or a key press, search by typing, drag and drop entries. The same menu runs on Windows,\n      macOS and Linux; a folder in the cloud gives every computer the same entries.</p>\n<p>Free to try for 14 days, then a one-time license.</p>\n<p>The tray icon needs a StatusNotifier tray: KDE Plasma, or GNOME with the AppIndicator extension.</p>",
+    
+        "categories": ["Utility"],
+        "authors" : null,
+        "license" : "LicenseRef-proprietary=https://hofknecht.eu/terms.html",
+        "links": [{"type":"Download","url":"https://hofknecht.eu/systemtraymenu/latest/SystemTrayMenu-linux-x64.AppImage?ref=appimagehub"}],
+        "icons": ["SystemTrayMenu/icons/scalable/systemtraymenu.svg"],
+        "screenshots" : ["https://hofknecht.eu/systemtraymenu/img/link-vorschau-en.jpg"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.39"
+        },
+    
+        {
         "name": "T-Money",
     
         "description": "T-Money — local-first, encrypted personal finance desktop app",
@@ -47364,6 +48483,21 @@
         },
     
         {
+        "name": "Tera_Recomp",
+    
+        "description": "Builds Pokemon Scarlet or Violet for this PC from your own game files",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"tukidev-lgtm","url":"https://github.com/tukidev-lgtm"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"tukidev-lgtm/Tera-recomp"},{"type":"Download","url":"https://github.com/tukidev-lgtm/Tera-recomp/releases"}],
+        "icons": ["Tera_Recomp/icons/256x256/totk-setup.png"],
+        "screenshots" : ["Tera_Recomp/screenshot.png"],
+        "libc": "bundled",
+        "self_contained": true
+        },
+    
+        {
         "name": "TermLoop",
     
         "description": "TermLoop Next desktop client",
@@ -47422,6 +48556,38 @@
         "links": [{"type":"GitHub","url":"daveymason/Termalime"},{"type":"Download","url":"https://github.com/daveymason/Termalime/releases"}],
         "icons": ["Termalime/icons/128x128/Termalime.png"],
         "screenshots" : ["Termalime/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Termalin",
+    
+        "description": "<p>Termalin is a cross-platform SSH client that keeps terminals, files and\n      credentials in one place.</p>\n<ul>\n  <li>Terminal emulator with xterm compatibility and browser-style tabs</li>\n  <li>SFTP and FTP file management, including a dual-pane file manager</li>\n  <li>Host organisation with folders, tags and colours</li>\n  <li>SSH key generation and management with a built-in agent</li>\n  <li>Command snippets and real-time server statistics</li>\n  <li>End-to-end encrypted sync of hosts and keys across devices</li>\n</ul>",
+    
+        "categories": ["Network"],
+        "authors" : [{"name":"termalinapp","url":"https://github.com/termalinapp"}],
+        "license" : "LicenseRef-proprietary=https://termal.in/licenseLicenseRef-proprietary=https://termal.in/license",
+        "links": [{"type":"GitHub","url":"termalinapp/termalin"},{"type":"Download","url":"https://github.com/termalinapp/termalin/releases"}],
+        "icons": ["Termalin/icons/512x512/in.termal.Termalin.png"],
+        "screenshots" : ["Termalin/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Termalith",
+    
+        "description": "Termalith desktop shell (Tauri boundary only",
+    
+        "categories": [null],
+        "authors" : [{"name":"mehaskari","url":"https://github.com/mehaskari"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"mehaskari/Termalith"},{"type":"Download","url":"https://github.com/mehaskari/Termalith/releases"}],
+        "icons": ["Termalith/icons/128x128/termalith-desktop.png"],
+        "screenshots" : ["Termalith/screenshot.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -47534,6 +48700,22 @@
         "links": [{"type":"GitHub","url":"termoso/termoso"},{"type":"Download","url":"https://github.com/termoso/termoso/releases"}],
         "icons": ["Termoso/icons/128x128/termoso-desktop.png"],
         "screenshots" : ["Termoso/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
+        "name": "Terndesk",
+    
+        "description": "A fast, keyboard-first, local-first email client",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"terndesk","url":"https://github.com/terndesk"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"terndesk/tern-releases"},{"type":"Download","url":"https://github.com/terndesk/tern-releases/releases"}],
+        "icons": ["Terndesk/icons/128x128/tern.png"],
+        "screenshots" : ["Terndesk/screenshot.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.35"
@@ -48852,6 +50034,22 @@
         },
     
         {
+        "name": "TubeHaus",
+    
+        "description": "Private YouTube client: no Google account, no ads, no tracking",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"biolend83","url":"https://github.com/biolend83"}],
+        "license" : "AGPL-3.0",
+        "links": [{"type":"GitHub","url":"biolend83/tubehaus"},{"type":"Download","url":"https://github.com/biolend83/tubehaus/releases"}],
+        "icons": ["TubeHaus/icons/512x512/io.github.biolend83.TubeHaus.png"],
+        "screenshots" : ["TubeHaus/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.17"
+        },
+    
+        {
         "name": "Tucano",
     
         "description": "Tucano is a team of AI agents that lives on your computer. You talk to them in channels",
@@ -49019,6 +50217,38 @@
         "links": [{"type":"GitHub","url":"tutao/tutanota"},{"type":"Download","url":"https://github.com/tutao/tutanota/releases"}],
         "icons": ["Tutanota/icons/512x512/tutanota-desktop.png"],
         "screenshots" : ["Tutanota/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
+        "name": "Tuvora",
+    
+        "description": "Tuvora IPTV and media player",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"paradox-kush","url":"https://github.com/paradox-kush"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"paradox-kush/TuvoraDesktop"},{"type":"Download","url":"https://github.com/paradox-kush/TuvoraDesktop/releases"}],
+        "icons": ["Tuvora/icons/512x512/Tuvora.png"],
+        "screenshots" : ["Tuvora/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.17"
+        },
+    
+        {
+        "name": "TuxEnc",
+    
+        "description": "<p>TuxEnc is a personal project. When I moved from Windows to Linux for good, I missed being able to convert several videos at the same time, using the graphics card, so the queue would go faster. So I decided to do something about it. I tried several scripts, but it all felt very tedious and I didn&apos;t have time to program, so one day I gave it a go with AI (Claude) to build a program that did what I needed, and the result surprised me. That&apos;s how TuxEnc was born.</p>\n<p>Then I added renaming for TV shows and movies and organising them in the media library. All in one, but choosing what to do each time: only convert, only rename, rename and move into the library, or everything at once. With a single program I could do, easily and comfortably, what I used to do with several (one to rename, another to convert…).</p>\n<p>Once I had tested it, I gave it to a friend who also has a media library. He told me it was great, that he no longer needed several programs, and that I should share it with the community so more people could do everything with just one.</p>\n<p>So here I am, releasing it under the GPL v3, following the philosophy and principles of Richard Stallman and the FSF: anyone can use it, study it, change it and share it, and enjoy something simple, easy and comfortable. Without them, our wonderful GNU/Linux world wouldn&apos;t exist. Thank you, Richard, for so much in exchange for so little.</p>\n<p>Let me introduce TuxEnc, our encoder penguin (Tux):</p>\n<ul>\n  <li>Several conversions at once, with the CPU and GPU encoders your computer supports (NVIDIA, AMD and Intel)</li>\n  <li>H.264, H.265, AV1 and VP9, in MKV, MP4 or WebM</li>\n  <li>Audio and subtitle tracks picked by your preferred languages</li>\n  <li>Videos that are already small are not compressed again</li>\n  <li>Identifies movies and episodes with TMDB, TheTVDB, TVmaze and IMDb and renames them into the library, with undo</li>\n  <li>A history of every file renamed or converted, and where it went</li>\n  <li>Imports HandBrake presets</li>\n  <li>Never overwrites the original files</li>\n</ul>\n<p>Interface in English and Spanish, with more languages coming later. FFmpeg is included, nothing else to install.</p>",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"Mortinner","url":"https://github.com/Mortinner"}],
+        "license" : "GPL-3.0-or-later",
+        "links": [{"type":"GitHub","url":"Mortinner/TuxEnc"},{"type":"Download","url":"https://github.com/Mortinner/TuxEnc/releases"}],
+        "icons": ["TuxEnc/icons/256x256/tuxenc.png"],
+        "screenshots" : ["https://raw.githubusercontent.com/Mortinner/TuxEnc/main/docs/capturas/tienda/1-cola.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.34"
@@ -49231,6 +50461,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.29"
+        },
+    
+        {
+        "name": "UC2",
+    
+        "description": "Launcher for the UC2 native static recompilation",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"linuxopt","url":"https://github.com/linuxopt"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"linuxopt/uc2-linux"},{"type":"Download","url":"https://github.com/linuxopt/uc2-linux/releases"}],
+        "icons": ["UC2/icons/scalable/uc2-native.svg"],
+        "screenshots" : ["UC2/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
         },
     
         {
@@ -50590,6 +51836,22 @@
         },
     
         {
+        "name": "VibeiDE",
+    
+        "description": "Local task orchestration for subscription-authenticated Codex and Claude Code sessions.",
+    
+        "categories": ["Development"],
+        "authors" : null,
+        "license" : null,
+        "links": null,
+        "icons": ["VibeiDE/icons/1024x1024/vibeide.png"],
+        "screenshots" : ["VibeiDE/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
         "name": "Viber",
     
         "description": "<p>Viber for Desktop lets you send free messages and make free calls to other Viber users on any device and network, in any country.</p>\n<p>Your contacts, messages and call history are synced with your mobile device.</p>\n<ul>\n  <li>End-to-end encrypted chats and calls</li>\n  <li>HD audio and video calls, group calls and screen sharing</li>\n  <li>Groups, communities and channels</li>\n  <li>Stickers, GIFs, files and voice messages</li>\n</ul>",
@@ -50599,7 +51861,7 @@
         "license" : "LicenseRef-proprietary=https://www.viber.com/en/terms/viber-terms-use/",
         "links": [{"type":"Download","url":"https://download.cdn.viber.com/desktop/Linux/viber.AppImage"}],
         "icons": ["Viber/icons/256x256/viber.png"],
-        "screenshots" : ["https://www.viber.com/app/uploads/main_WINDOWS.png"],
+        "screenshots" : ["https://download.cdn.viber.com/desktop/Linux/screenshots/viber-chats.png"],
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.28"
@@ -51727,6 +52989,21 @@
         },
     
         {
+        "name": "Wazzup",
+    
+        "description": "Chat on WhatsApp from your GNOME desktop",
+    
+        "categories": ["Network"],
+        "authors" : [{"name":"balthier82","url":"https://github.com/balthier82"}],
+        "license" : "GPL-3.0-or-later",
+        "links": [{"type":"GitHub","url":"balthier82/wazzup"},{"type":"Download","url":"https://github.com/balthier82/wazzup/releases"}],
+        "icons": ["Wazzup/icons/scalable/io.github.balthier82.Wazzup.svg"],
+        "screenshots" : ["Wazzup/screenshot.png"],
+        "libc": "bundled",
+        "self_contained": true
+        },
+    
+        {
         "name": "WeChat_Claude_Code",
     
         "description": "Chat with Claude Code from WeChat — desktop app (Electron) + CLI",
@@ -52528,6 +53805,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.38"
+        },
+    
+        {
+        "name": "WorkStudio",
+    
+        "description": "WorkStudio desktop application",
+    
+        "categories": ["Utility"],
+        "authors" : [{"name":"Work-Agent","url":"https://github.com/Work-Agent"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"Work-Agent/WorkStudio"},{"type":"Download","url":"https://github.com/Work-Agent/WorkStudio/releases"}],
+        "icons": ["WorkStudio/icons/128x128/work-studio.png"],
+        "screenshots" : ["WorkStudio/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
         },
     
         {
@@ -53370,6 +54663,22 @@
         },
     
         {
+        "name": "Yoink",
+    
+        "description": "Download high-fidelity video and audio",
+    
+        "categories": ["AudioVideo"],
+        "authors" : [{"name":"ayozetr","url":"https://github.com/ayozetr"}],
+        "license" : "AGPL-3.0",
+        "links": [{"type":"GitHub","url":"ayozetr/yoink-app"},{"type":"Download","url":"https://github.com/ayozetr/yoink-app/releases"}],
+        "icons": ["Yoink/icons/512x512/yoink.png"],
+        "screenshots" : ["Yoink/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "Yoke_Calendar",
     
         "description": "Yoke Calendar — a macOS-style work-scheduling calendar (Electron)",
@@ -53971,6 +55280,21 @@
         },
     
         {
+        "name": "Zonith",
+    
+        "description": "Builds Tears of the Kingdom for this PC from your own game files",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"Dittobyte","url":"https://github.com/Dittobyte"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"Dittobyte/Zonith"},{"type":"Download","url":"https://github.com/Dittobyte/Zonith/releases"}],
+        "icons": ["Zonith/icons/256x256/totk-setup.png"],
+        "screenshots" : ["Zonith/screenshot.png"],
+        "libc": "bundled",
+        "self_contained": true
+        },
+    
+        {
         "name": "Zoom",
     
         "description": "Zoom Video Conference",
@@ -53994,6 +55318,22 @@
         "links": [{"type":"GitHub","url":"zulip/zulip-electron"},{"type":"Download","url":"https://github.com/zulip/zulip-electron/releases"}],
         "icons": null,
         "screenshots" : ["Zulip/screenshot.png"]
+        },
+    
+        {
+        "name": "ZumiBot",
+    
+        "description": "Manage Claude Code agents and chat with them",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"MhdAljuboori","url":"https://github.com/MhdAljuboori"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"MhdAljuboori/ZumiBot"},{"type":"Download","url":"https://github.com/MhdAljuboori/ZumiBot/releases"}],
+        "icons": ["ZumiBot/icons/512x512/zumibot.png"],
+        "screenshots" : ["ZumiBot/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
         },
     
         {
@@ -56922,6 +58262,22 @@
         },
     
         {
+        "name": "drig-race-driver",
+    
+        "description": "Open-source engine for Race Driver: GRID (2008)",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"PipeKnight","url":"https://github.com/PipeKnight"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"PipeKnight/drig-race-driver"},{"type":"Download","url":"https://github.com/PipeKnight/drig-race-driver/releases"}],
+        "icons": ["drig-race-driver/icons/1254x1254/drig.png"],
+        "screenshots" : ["drig-race-driver/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "dsd-neo",
     
         "description": "Decode various digital voice protocols from audio and SDR",
@@ -57690,6 +59046,22 @@
         "links": [{"type":"GitHub","url":"matthieuy/feedseries"},{"type":"Download","url":"https://github.com/matthieuy/feedseries/releases"}],
         "icons": null,
         "screenshots" : ["feedseries/screenshot.png"]
+        },
+    
+        {
+        "name": "ffmpegnodes",
+    
+        "description": "Node-based GUI for ffmpeg",
+    
+        "categories": [null],
+        "authors" : [{"name":"ChrisPZone","url":"https://github.com/ChrisPZone"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"ChrisPZone/ffmpegnodes"},{"type":"Download","url":"https://github.com/ChrisPZone/ffmpegnodes/releases"}],
+        "icons": ["ffmpegnodes/icons/128x128/ffmpegnodes.png"],
+        "screenshots" : ["ffmpegnodes/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -59562,6 +60934,22 @@
         },
     
         {
+        "name": "jsFluffel",
+    
+        "description": "<p>Every egg hatches into a surprise: a bunny, a little bear, a kitten, a tiny dragon or a lamb, each with its own colours and character. Feed it, bathe it, cuddle it, and watch it grow up day by day, in real time.</p>\n<ul>\n  <li>A whole house to furnish, with a kitchen, a garden, an orchard and a field</li>\n  <li>Forests where you plant trees, fell them and build furniture from the wood</li>\n  <li>Cook, sew and do woodwork, and get better at it the more you practise</li>\n  <li>Hens, cows, pigs, goats and angora bunnies in the cellar</li>\n  <li>Mini games to win food, coins, furniture and clothes</li>\n  <li>Visitors, a sweetheart and a family that grows</li>\n  <li>Weather and seasons that follow the real clock</li>\n</ul>",
+    
+        "categories": ["Game"],
+        "authors" : null,
+        "license" : "LicenseRef-proprietaryLicenseRef-proprietary",
+        "links": [{"type":"Download","url":"https://www.budbrain.de/appimage/jsfluffel-x86_64.AppImage"}],
+        "icons": ["jsFluffel/icons/128x128/jsFluffel.png"],
+        "screenshots" : ["https://www.budbrain.de/budbrain-software/images/linux/fluffel-1-room.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
         "name": "jsLinuxCleanup",
     
         "description": "Free up disk space and see what is installed, what starts up and what is scheduled",
@@ -60438,6 +61826,22 @@
         "links": [{"type":"GitHub","url":"probonopd/linuxdeployqt"},{"type":"Download","url":"https://github.com/probonopd/linuxdeployqt/releases"}],
         "icons": null,
         "screenshots" : ["linuxdeployqt/screenshot.png"]
+        },
+    
+        {
+        "name": "linxira-zeta",
+    
+        "description": "Zeta desktop shell: Electron 45 hosting the Work Studio and Stats UI from the standalone Zeta kernel, with SSH execution targets (no system browser)",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"Linxira-OS","url":"https://github.com/Linxira-OS"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"Linxira-OS/linxira-zeta"},{"type":"Download","url":"https://github.com/Linxira-OS/linxira-zeta/releases"}],
+        "icons": ["linxira-zeta/icons/512x512/zeta-desktop.png"],
+        "screenshots" : ["linxira-zeta/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
         },
     
         {
@@ -62654,6 +64058,22 @@
         },
     
         {
+        "name": "parallax-presentations",
+    
+        "description": "Parallax is a slide editor. Put live graphs, physics and circuit diagrams, equations and 3D molecules on a slide, and move them while you present.",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"jbirky","url":"https://github.com/jbirky"}],
+        "license" : "AGPL-3.0",
+        "links": [{"type":"GitHub","url":"jbirky/parallax-presentations"},{"type":"Download","url":"https://github.com/jbirky/parallax-presentations/releases"}],
+        "icons": ["parallax-presentations/icons/128x128/parallax.png"],
+        "screenshots" : ["parallax-presentations/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
+        },
+    
+        {
         "name": "parsec-linux-appimage",
     
         "description": "Parsec game streaming client",
@@ -63172,6 +64592,22 @@
         "libc": "host",
         "self_contained": false,
         "glibc_required": "2.17"
+        },
+    
+        {
+        "name": "pkg2",
+    
+        "description": "<p>pkg2appimage is a tool that lets you generate AppImage files from existing packages. An AppImage\n      is a self-running bundle that contains an application and everything\n      it needs to run that cannot reasonably expected to be part of each target system.</p>\n<p>This can include libraries that are not commonly available on target systems,\n      resources such as translations, icons, fonts, and other auxiliary files.\n      pkg2appimage makes it easy to take an existing package (e.g., a deb)\n      and turn it into an AppImage.</p>",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"AppImageCommunity","url":"https://github.com/AppImageCommunity"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"AppImageCommunity/pkg2appimage"},{"type":"Download","url":"https://github.com/AppImageCommunity/pkg2appimage/releases"}],
+        "icons": ["pkg2/icons/128x128/appimagetool.png"],
+        "screenshots" : ["pkg2/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.30"
         },
     
         {
@@ -65321,6 +66757,22 @@
         },
     
         {
+        "name": "strIDEterm",
+    
+        "description": "Multi-workspace terminal app for developers with Docker, Git, remote access, and plugin support",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"jstradej","url":"https://github.com/jstradej"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"jstradej/strideterm"},{"type":"Download","url":"https://github.com/jstradej/strideterm/releases"}],
+        "icons": ["strIDEterm/icons/1024x1024/strideterm.png"],
+        "screenshots" : ["strIDEterm/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.34"
+        },
+    
+        {
         "name": "strans",
     
         "description": "<p>strans (string transform) is an intuitive string manipulation utility for the shell (primarily Unix, but should work cross-platform). The user does not need to know any programming. All she needs to do is provide strans with a set of examples. strans will automagically learn transformation rules from these examples and apply them to the input given on STDIN.</p>",
@@ -65751,6 +67203,22 @@
         },
     
         {
+        "name": "th08-rs",
+    
+        "description": "Clean-room reimplementation of Touhou 8: Imperishable Night (needs your own copy of the game)",
+    
+        "categories": ["Game"],
+        "authors" : [{"name":"kauri-off","url":"https://github.com/kauri-off"}],
+        "license" : "GPL-3.0",
+        "links": [{"type":"GitHub","url":"kauri-off/th08-rs"},{"type":"Download","url":"https://github.com/kauri-off/th08-rs/releases"}],
+        "icons": ["th08-rs/icons/256x256/th08.png"],
+        "screenshots" : ["th08-rs/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
+        },
+    
+        {
         "name": "theFrame",
     
         "categories": ["AudioVideo"],
@@ -66092,6 +67560,22 @@
         "screenshots" : ["toyxyz_RGBMocap/screenshot.png"],
         "libc": "host",
         "self_contained": false
+        },
+    
+        {
+        "name": "tpdf",
+    
+        "description": "<p>Open PDF documents, annotate pages, fill in forms and save your changes.\n    Text recognition adds a searchable text layer to scanned documents.</p>",
+    
+        "categories": ["Office"],
+        "authors" : [{"name":"tstone-1","url":"https://github.com/tstone-1"}],
+        "license" : "MIT",
+        "links": [{"type":"GitHub","url":"tstone-1/tpdf"},{"type":"Download","url":"https://github.com/tstone-1/tpdf/releases"}],
+        "icons": ["tpdf/icons/128x128/tpdf.png"],
+        "screenshots" : ["tpdf/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.35"
         },
     
         {
@@ -66462,6 +67946,22 @@
         "screenshots" : ["utilpaisagem/screenshot.png"],
         "libc": "bundled",
         "self_contained": true
+        },
+    
+        {
+        "name": "uvcs-desktop-client",
+    
+        "description": "A modern desktop client for Unity Version Control, powered by the cm CLI.",
+    
+        "categories": ["Development"],
+        "authors" : [{"name":"Unity-Technologies","url":"https://github.com/Unity-Technologies"}],
+        "license" : null,
+        "links": [{"type":"GitHub","url":"Unity-Technologies/uvcs-desktop-client"},{"type":"Download","url":"https://github.com/Unity-Technologies/uvcs-desktop-client/releases"}],
+        "icons": ["uvcs-desktop-client/icons/256x256/uvcs-desktop.png"],
+        "screenshots" : ["uvcs-desktop-client/screenshot.png"],
+        "libc": "host",
+        "self_contained": false,
+        "glibc_required": "2.25"
         },
     
         {
