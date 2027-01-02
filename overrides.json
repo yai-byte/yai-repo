@@ -1,0 +1,15 @@
+{
+  "packages": [
+    {
+      "id": "musescore",
+      "name": "MuseScore",
+      "homepage": "https://musescore.org",
+      "source": {
+        "type": "github_release",
+        "owner": "musescore",
+        "repo": "MuseScore",
+        "asset_pattern": ".*\\.AppImage$"
+      }
+    }
+  ]
+}

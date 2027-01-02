@@ -35,6 +35,9 @@ jobs:
           ./yai-src/yai repo add appimage
           ./yai-src/yai repo update appimage
 
+      - name: Apply index overrides
+        run: python3 scripts/apply-overrides.py overrides.json index.json
+
       - name: 解析所有架构（跳过 github_release 资源抓取）
         run: ./yai-src/yai-resolve --arch all --concurrency 16 --skip-github
 
