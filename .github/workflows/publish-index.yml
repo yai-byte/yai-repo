@@ -38,4 +38,15 @@ jobs:
       - name: 解析所有架构（跳过 github_release 资源抓取）
         run: ./yai-src/yai-resolve --arch all --concurrency 16 --skip-github
 
-
+      - name: Publish index + feed to GitHub (jsDelivr 自动从本仓库取)
+        run: |
+          curl -fsSL https://appimage.github.io/feed.json -o feed.json || true
+          git config user.name  "yai-index-bot"
+          git config user.email "yai-index-bot@users.noreply.github.com"
+          git add index.json feed.json
+          if git diff --cached --quiet; then
+            echo "index.json unchanged; nothing to publish"
+          else
+            git commit -m "chore: daily index refresh ($(date -u +%Y-%m-%d))"
+            git push
+          fi
